@@ -1,1 +1,1 @@
-![](https://imgur.com/Mq5e8gC)
+<blockquote class="imgur-embed-pub" lang="en" data-id="Mq5e8gC"><a href="//imgur.com/Mq5e8gC">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
