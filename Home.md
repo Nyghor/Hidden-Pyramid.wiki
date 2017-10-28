@@ -40,7 +40,7 @@ A list of the commands you can use in the game.
 * avoid: You prepare to avoid the next enemy attack. (Only usable while in combat)
 
 ## Map
-Link to the map here.
+Link to the map [here](https://github.com/Nyghor/Hidden-Pyramid/wiki/Map).
 
 ## Need Help?
 Here you can find a guide of the game.
