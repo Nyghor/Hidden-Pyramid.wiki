@@ -1,1 +1,1 @@
-![](images/Mapa.png)
+[[/images/Mapa.png]]
